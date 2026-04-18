@@ -1,0 +1,6 @@
+[submodule "Kinoko"]
+	path = Kinoko
+	url = https://github.com/vabold/Kinoko
+[submodule "Wii-RL"]
+	path = Wii-RL
+	url = https://github.com/VIPTankz/Wii-RL
